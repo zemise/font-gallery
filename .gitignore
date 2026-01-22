@@ -1,0 +1,23 @@
+# 忽略特定的文件
+AGENTS.md
+
+# 通常还会忽略一些其他常见的文件
+# .DS_Store (Mac系统文件)
+.DS_Store
+
+# 编辑器/IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志文件
+*.log
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 依赖目录
+node_modules/

@@ -1,0 +1,9 @@
+server:
+  port: 18080
+
+app:
+  fonts:
+    # Leave blank to auto-detect the repo font/ directory.
+    dir:
+    scanOnStartup: true
+    rescanIntervalMinutes: 0   # 0=disabled
